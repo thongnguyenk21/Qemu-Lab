@@ -1,0 +1,22 @@
+[vm]
+name = "aarch64-default"
+arch = "aarch64"
+cpu = "cortex-a72"
+memory = "1G"
+smp = 4
+
+[kernel]
+path = "kernels/linux-6.1/Image"
+cmdline = "console=ttyAMA0 root=/dev/vda rw"
+
+[rootfs]
+path = "images/minimal-aarch64.qcow2"
+overlay = true
+
+[network]
+type = "user"
+ports = ["2222:22"]
+
+[debug]
+gdb = false
+gdb_port = 1234

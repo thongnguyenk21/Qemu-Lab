@@ -1,0 +1,22 @@
+[vm]
+name = "x86_64-default"
+arch = "x86_64"
+cpu = "host"           # KVM/HVF accelerated
+memory = "1G"
+smp = 2
+
+[kernel]
+path = "kernels/linux-6.1/bzImage"
+cmdline = "console=ttyS0 root=/dev/vda rw nokaslr"
+
+[rootfs]
+path = "images/minimal-x86_64.qcow2"
+overlay = true
+
+[network]
+type = "user"
+ports = ["2222:22"]
+
+[debug]
+gdb = false
+gdb_port = 1234

@@ -1,0 +1,5 @@
+[profile]
+name = "kernel-dev"
+description = "Kernel module development and debugging"
+tools = ["kgdb", "ftrace", "coredump"]
+kernel_config = ["CONFIG_KGDB=y", "CONFIG_DEBUG_INFO=y", "CONFIG_FRAME_POINTER=y"]

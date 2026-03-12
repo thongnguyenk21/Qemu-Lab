@@ -1,0 +1,5 @@
+[profile]
+name = "memory-hunt"
+description = "Find all memory bugs: leaks, overflows, use-after-free"
+tools = ["asan", "valgrind", "coredump"]
+compile_flags = ["-g", "-O0", "-fno-omit-frame-pointer"]

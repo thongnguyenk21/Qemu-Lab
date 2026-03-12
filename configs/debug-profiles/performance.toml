@@ -1,0 +1,5 @@
+[profile]
+name = "performance"
+description = "Profile CPU, memory, and I/O performance"
+tools = ["perf", "ftrace"]
+compile_flags = ["-g", "-O2"]
